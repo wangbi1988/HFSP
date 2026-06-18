@@ -1,0 +1,16 @@
+import os
+import numpy as np
+
+PARAMS = {
+    "state_dim":55,
+    "action_dim" : 5,
+    "machine_num" : 10,
+    # "max_job_num" : [25,50,70,140,200,300],
+    # "lambda_rate" :[.05,.05,.05,.05,.05,.05],
+    "max_job_num":[200,300],
+    "lambda_rate":[.03,.03],
+
+    "seed":42,
+    "fjsp_same_path":"experiment/fjsp/fjsp_same.json",
+    "seed_list" : np.random.RandomState(42).randint(0, 1e6, size=1000000)
+}
